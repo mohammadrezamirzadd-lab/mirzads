@@ -11,3 +11,5 @@ user_names = [
     "Yasna",
     "Zahra"
 ]
+
+print(user_names)
