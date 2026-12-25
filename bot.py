@@ -1,4 +1,4 @@
-user_name = "Mohammad reza mirzad"
+user_name = "Amir mohammad Mirzad"
 print(user_name)
 
 user_names = [
