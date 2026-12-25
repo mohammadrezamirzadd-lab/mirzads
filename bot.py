@@ -7,9 +7,9 @@ user_names = [
     "Reza",
     "Amir taha",
     "Nader",
-    "Zohre",
+    "Ali",
     "Yasna",
-    "Zahra"
+    "hossin"
 ]
 
 print(user_names)
